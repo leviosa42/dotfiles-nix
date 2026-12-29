@@ -263,7 +263,7 @@
                                            ;;
                                         "aarch64-linux")
                                           case "$hostname" in
-                                            "rpi5-walts")
+                                            "rpi5-waltz")
                                               run_command "home-manager switch --flake .#rpi5-waltz -b bak"
                                               ;;
                                             "rpi4-rondo")
